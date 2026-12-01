@@ -1,0 +1,17 @@
+{
+  "goal": "FloristMan yerel site prototipini iki bağımsız incelemeyle doğrula",
+  "tasks": [
+    {
+      "id": "accessibility",
+      "deps": [],
+      "owns": ["site/ACCESSIBILITY.md"],
+      "prompt": "Read the site's index.html, styles.css and script.js. Independently review keyboard navigation, responsive menu behavior, semantics, image fallback, contrast risks and reduced motion. Write a concise evidence-based site/ACCESSIBILITY.md report with severity, exact file/selector and concrete fixes. Do not change implementation files. Mark browser-only observations unverified."
+    },
+    {
+      "id": "content",
+      "deps": [],
+      "owns": ["site/CONTENT_REVIEW.md"],
+      "prompt": "Read the site and floristman-order.md content reproduced here: FloristMan Çiçekçilik Organizasyon, Yukarı Bahçelievler 65. Sk. 16/A 06490 Çankaya/Ankara, phone +90 532 583 10 14, Instagram floristmancicekcilik. Independently review all claims, contact links, WhatsApp message contexts, SEO metadata, visual source labels and readiness for publication. Write a concise evidence-based site/CONTENT_REVIEW.md with concrete defects and unverified items. Do not modify implementation files."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "timeout_seconds": 600,
+  "file_task": true,
+  "max_attempts_per_stage": 2,
+  "max_escalations": 2,
+  "roles": {
+    "worker": {
+      "driver": "codex",
+      "argv": [
+        "C:\\Users\\aonur\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+        "exec", "--ephemeral", "--skip-git-repo-check", "--sandbox", "workspace-write",
+        "--model", "gpt-6.2-sol", "--output-schema", "worker-reply.schema.json",
+        "--output-last-message", "{output}"
+      ]
+    },
+    "triage": {"driver": "claude", "argv": ["claude", "-p", "--model", "sonnet", "--output-format", "json", "--max-turns", "1", "--tools", "", "--no-session-persistence"]},
+    "opus": {"driver": "claude", "argv": ["claude", "-p", "--model", "opus", "--output-format", "json", "--max-turns", "1", "--tools", "", "--no-session-persistence"]}
+  }
+}

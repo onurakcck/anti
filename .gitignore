@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ai-opera/
+.ai-opera-parallel/
+edge-profile/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
